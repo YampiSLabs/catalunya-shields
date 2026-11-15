@@ -1,16 +1,16 @@
 # Catalunya Shields Status 🛡️
 
 Total municipalities: **947**
-Downloaded: **508**
-Pending: **439**
-Progress: **53.6%**
+Downloaded: **511**
+Pending: **436**
+Progress: **54.0%**
 
-`[████████████████░░░░░░░░░░░░░░] 53.6%`
+`[████████████████░░░░░░░░░░░░░░] 54.0%`
 
 ## Provinces Overview
 
 <details>
-<summary><b>Barcelona (178/311 - 57.2%)</b></summary>
+<summary><b>Barcelona (179/311 - 57.6%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -95,7 +95,7 @@ Progress: **53.6%**
 | el Masnou | `el-masnou` | ✅ Downloaded |
 | el Papiol | `el-papiol` | ✅ Downloaded |
 | el Pla del Penedès | `el-pla-del-penedes` | ✅ Downloaded |
-| el Pont de Vilomara i Rocafort | `el-pont-de-vilomara-i-rocafort` | ❌ Pending |
+| el Pont de Vilomara i Rocafort | `el-pont-de-vilomara-i-rocafort` | ✅ Downloaded |
 | el Prat de Llobregat | `el-prat-de-llobregat` | ❌ Pending |
 | els Hostalets de Pierola | `els-hostalets-de-pierola` | ❌ Pending |
 | els Prats de Rei | `els-prats-de-rei` | ❌ Pending |
@@ -329,7 +329,7 @@ Progress: **53.6%**
 </details>
 
 <details>
-<summary><b>Girona (109/221 - 49.3%)</b></summary>
+<summary><b>Girona (110/221 - 49.8%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -387,7 +387,7 @@ Progress: **53.6%**
 | Darnius | `darnius` | ✅ Downloaded |
 | Das | `das` | ❌ Pending |
 | el Far d'Empordà | `el-far-demporda` | ❌ Pending |
-| el Port de la Selva | `el-port-de-la-selva` | ❌ Pending |
+| el Port de la Selva | `el-port-de-la-selva` | ✅ Downloaded |
 | Espinelves | `espinelves` | ✅ Downloaded |
 | Espolla | `espolla` | ✅ Downloaded |
 | Esponellà | `esponella` | ✅ Downloaded |
@@ -558,7 +558,7 @@ Progress: **53.6%**
 </details>
 
 <details>
-<summary><b>Lleida (127/231 - 55.0%)</b></summary>
+<summary><b>Lleida (128/231 - 55.4%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -630,7 +630,7 @@ Progress: **53.6%**
 | el Palau d'Anglesola | `el-palau-danglesola` | ❌ Pending |
 | el Poal | `el-poal` | ✅ Downloaded |
 | el Pont de Bar | `el-pont-de-bar` | ✅ Downloaded |
-| el Pont de Suert | `el-pont-de-suert` | ❌ Pending |
+| el Pont de Suert | `el-pont-de-suert` | ✅ Downloaded |
 | el Soleràs | `el-soleras` | ✅ Downloaded |
 | el Vilosell | `el-vilosell` | ✅ Downloaded |
 | els Alamús | `els-alamus` | ❌ Pending |

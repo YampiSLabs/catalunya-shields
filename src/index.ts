@@ -215,6 +215,9 @@ export { default as ElPlaDelPenedès } from "../assets/svg/el-pla-del-penedes.sv
 export { default as ElPlaDeSantaMaria } from "../assets/svg/el-pla-de-santa-maria.svg";
 export { default as ElPoal } from "../assets/svg/el-poal.svg";
 export { default as ElPontDeBar } from "../assets/svg/el-pont-de-bar.svg";
+export { default as ElPontDeSuert } from "../assets/svg/el-pont-de-suert.svg";
+export { default as ElPontDeVilomaraIRocafort } from "../assets/svg/el-pont-de-vilomara-i-rocafort.svg";
+export { default as ElPortDeLaSelva } from "../assets/svg/el-port-de-la-selva.svg";
 export { default as ElSoleràs } from "../assets/svg/el-soleras.svg";
 export { default as ElVendrell } from "../assets/svg/el-vendrell.svg";
 export { default as ElVilosell } from "../assets/svg/el-vilosell.svg";

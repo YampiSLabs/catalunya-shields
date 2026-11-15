@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "data/municipalities.json",
   "municipalityCount": 947,
-  "downloadedCount": 508,
-  "missingCount": 439,
+  "downloadedCount": 511,
+  "missingCount": 436,
   "candidateFilesAreAdvisory": true,
   "missingBySlug": {
     "abrera": {
@@ -3663,36 +3663,6 @@
       "rawSvgPath": "raw/svg/el-pont-darmentera.svg",
       "assetSvgPath": "assets/svg/el-pont-darmentera.svg",
       "candidatePath": "data/commons-candidates/el-pont-darmentera.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "el-pont-de-suert": {
-      "slug": "el-pont-de-suert",
-      "name": "el Pont de Suert",
-      "province": "Lleida",
-      "rawSvgPath": "raw/svg/el-pont-de-suert.svg",
-      "assetSvgPath": "assets/svg/el-pont-de-suert.svg",
-      "candidatePath": "data/commons-candidates/el-pont-de-suert.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "el-pont-de-vilomara-i-rocafort": {
-      "slug": "el-pont-de-vilomara-i-rocafort",
-      "name": "el Pont de Vilomara i Rocafort",
-      "province": "Barcelona",
-      "rawSvgPath": "raw/svg/el-pont-de-vilomara-i-rocafort.svg",
-      "assetSvgPath": "assets/svg/el-pont-de-vilomara-i-rocafort.svg",
-      "candidatePath": "data/commons-candidates/el-pont-de-vilomara-i-rocafort.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "el-port-de-la-selva": {
-      "slug": "el-port-de-la-selva",
-      "name": "el Port de la Selva",
-      "province": "Girona",
-      "rawSvgPath": "raw/svg/el-port-de-la-selva.svg",
-      "assetSvgPath": "assets/svg/el-port-de-la-selva.svg",
-      "candidatePath": "data/commons-candidates/el-port-de-la-selva.json",
       "rawSvgPresent": false,
       "nextStep": "find-reviewed-commons-svg"
     },

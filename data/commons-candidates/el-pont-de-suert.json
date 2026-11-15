@@ -1,0 +1,44 @@
+[
+  {
+    "title": "File:Escut del Pont de Suert.svg",
+    "score": 160,
+    "confidence": "high",
+    "isSvg": true,
+    "matchesMunicipality": true
+  },
+  {
+    "title": "File:Antic escut municipal del Pont de Suert.svg",
+    "score": 30,
+    "confidence": "low",
+    "isSvg": true,
+    "matchesMunicipality": false
+  },
+  {
+    "title": "File:Escut antic de Llesp.PNG",
+    "score": 10,
+    "confidence": "low",
+    "isSvg": false,
+    "matchesMunicipality": false
+  },
+  {
+    "title": "File:Escut antic de Malpàs.png",
+    "score": 10,
+    "confidence": "low",
+    "isSvg": false,
+    "matchesMunicipality": false
+  },
+  {
+    "title": "File:Escut municipal antic de Viu de Llevata.PNG",
+    "score": 10,
+    "confidence": "low",
+    "isSvg": false,
+    "matchesMunicipality": false
+  },
+  {
+    "title": "File:Escut municipal antic del Pont de Suert.PNG",
+    "score": 10,
+    "confidence": "low",
+    "isSvg": false,
+    "matchesMunicipality": false
+  }
+]
