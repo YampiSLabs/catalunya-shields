@@ -1,16 +1,16 @@
 # Catalunya Shields Status 🛡️
 
 Total municipalities: **947**
-Downloaded: **511**
-Pending: **436**
-Progress: **54.0%**
+Downloaded: **516**
+Pending: **431**
+Progress: **54.5%**
 
-`[████████████████░░░░░░░░░░░░░░] 54.0%`
+`[████████████████░░░░░░░░░░░░░░] 54.5%`
 
 ## Provinces Overview
 
 <details>
-<summary><b>Barcelona (179/311 - 57.6%)</b></summary>
+<summary><b>Barcelona (180/311 - 57.9%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -154,7 +154,7 @@ Progress: **54.0%**
 | Masquefa | `masquefa` | ❌ Pending |
 | Matadepera | `matadepera` | ❌ Pending |
 | Mataró | `mataro` | ✅ Downloaded |
-| Mediona | `mediona` | ❌ Pending |
+| Mediona | `mediona` | ✅ Downloaded |
 | Moià | `moia` | ✅ Downloaded |
 | Molins de Rei | `molins-de-rei` | ✅ Downloaded |
 | Mollet del Vallès | `mollet-del-valles` | ✅ Downloaded |
@@ -329,7 +329,7 @@ Progress: **54.0%**
 </details>
 
 <details>
-<summary><b>Girona (110/221 - 49.8%)</b></summary>
+<summary><b>Girona (113/221 - 51.1%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -435,12 +435,12 @@ Progress: **54.0%**
 | Lloret de Mar | `lloret-de-mar` | ❌ Pending |
 | Maçanes | `macanes` | ❌ Pending |
 | Maçanet de Cabrenys | `macanet-de-cabrenys` | ❌ Pending |
-| Maçanet de la Selva | `macanet-de-la-selva` | ❌ Pending |
+| Maçanet de la Selva | `macanet-de-la-selva` | ✅ Downloaded |
 | Madremanya | `madremanya` | ❌ Pending |
 | Maià de Montcal | `maia-de-montcal` | ❌ Pending |
 | Masarac i Vilarnadal | `masarac-i-vilarnadal` | ❌ Pending |
-| Meranges | `meranges` | ❌ Pending |
-| Mieres | `mieres` | ❌ Pending |
+| Meranges | `meranges` | ✅ Downloaded |
+| Mieres | `mieres` | ✅ Downloaded |
 | Mollet de Peralada | `mollet-de-peralada` | ❌ Pending |
 | Molló | `mollo` | ✅ Downloaded |
 | Mont-ras | `mont-ras` | ✅ Downloaded |
@@ -558,7 +558,7 @@ Progress: **54.0%**
 </details>
 
 <details>
-<summary><b>Lleida (128/231 - 55.4%)</b></summary>
+<summary><b>Lleida (129/231 - 55.8%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -704,7 +704,7 @@ Progress: **54.0%**
 | Maldà | `malda` | ❌ Pending |
 | Massalcoreig | `massalcoreig` | ❌ Pending |
 | Massoteres | `massoteres` | ❌ Pending |
-| Menàrguens | `menarguens` | ❌ Pending |
+| Menàrguens | `menarguens` | ✅ Downloaded |
 | Miralcamp | `miralcamp` | ❌ Pending |
 | Mollerussa | `mollerussa` | ❌ Pending |
 | Montellà i Martinet | `montella-i-martinet` | ✅ Downloaded |

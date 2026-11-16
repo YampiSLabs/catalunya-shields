@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "data/municipalities.json",
   "municipalityCount": 947,
-  "downloadedCount": 511,
-  "missingCount": 436,
+  "downloadedCount": 516,
+  "missingCount": 431,
   "candidateFilesAreAdvisory": true,
   "missingBySlug": {
     "abrera": {
@@ -983,56 +983,6 @@
       "rawSvgPath": "raw/svg/macanet-de-cabrenys.svg",
       "assetSvgPath": "assets/svg/macanet-de-cabrenys.svg",
       "candidatePath": "data/commons-candidates/macanet-de-cabrenys.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "macanet-de-la-selva": {
-      "slug": "macanet-de-la-selva",
-      "name": "Maçanet de la Selva",
-      "province": "Girona",
-      "rawSvgPath": "raw/svg/macanet-de-la-selva.svg",
-      "assetSvgPath": "assets/svg/macanet-de-la-selva.svg",
-      "candidatePath": "data/commons-candidates/macanet-de-la-selva.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "mediona": {
-      "slug": "mediona",
-      "name": "Mediona",
-      "province": "Barcelona",
-      "rawSvgPath": "raw/svg/mediona.svg",
-      "assetSvgPath": "assets/svg/mediona.svg",
-      "candidatePath": "data/commons-candidates/mediona.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "menarguens": {
-      "slug": "menarguens",
-      "name": "Menàrguens",
-      "province": "Lleida",
-      "rawSvgPath": "raw/svg/menarguens.svg",
-      "assetSvgPath": "assets/svg/menarguens.svg",
-      "candidatePath": "data/commons-candidates/menarguens.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "meranges": {
-      "slug": "meranges",
-      "name": "Meranges",
-      "province": "Girona",
-      "rawSvgPath": "raw/svg/meranges.svg",
-      "assetSvgPath": "assets/svg/meranges.svg",
-      "candidatePath": "data/commons-candidates/meranges.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "mieres": {
-      "slug": "mieres",
-      "name": "Mieres",
-      "province": "Girona",
-      "rawSvgPath": "raw/svg/mieres.svg",
-      "assetSvgPath": "assets/svg/mieres.svg",
-      "candidatePath": "data/commons-candidates/mieres.json",
       "rawSvgPresent": false,
       "nextStep": "find-reviewed-commons-svg"
     },

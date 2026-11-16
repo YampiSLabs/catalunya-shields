@@ -315,6 +315,7 @@ export { default as LlinarsDelVallès } from "../assets/svg/llinars-del-valles.s
 export { default as Llobera } from "../assets/svg/llobera.svg";
 export { default as Llorac } from "../assets/svg/llorac.svg";
 export { default as LlorençDelPenedès } from "../assets/svg/llorenc-del-penedes.svg";
+export { default as MaçanetDeLaSelva } from "../assets/svg/macanet-de-la-selva.svg";
 export { default as Marçà } from "../assets/svg/marca.svg";
 export { default as Margalef } from "../assets/svg/margalef.svg";
 export { default as Marganell } from "../assets/svg/marganell.svg";
@@ -323,6 +324,10 @@ export { default as Martorelles } from "../assets/svg/martorelles.svg";
 export { default as MasDeBarberans } from "../assets/svg/mas-de-barberans.svg";
 export { default as Masdenverge } from "../assets/svg/masdenverge.svg";
 export { default as Mataró } from "../assets/svg/mataro.svg";
+export { default as Mediona } from "../assets/svg/mediona.svg";
+export { default as Menàrguens } from "../assets/svg/menarguens.svg";
+export { default as Meranges } from "../assets/svg/meranges.svg";
+export { default as Mieres } from "../assets/svg/mieres.svg";
 export { default as Miravet } from "../assets/svg/miravet.svg";
 export { default as Moià } from "../assets/svg/moia.svg";
 export { default as MolinsDeRei } from "../assets/svg/molins-de-rei.svg";
