@@ -1,16 +1,16 @@
 # Catalunya Shields Status 🛡️
 
 Total municipalities: **947**
-Downloaded: **516**
-Pending: **431**
-Progress: **54.5%**
+Downloaded: **519**
+Pending: **428**
+Progress: **54.8%**
 
-`[████████████████░░░░░░░░░░░░░░] 54.5%`
+`[████████████████░░░░░░░░░░░░░░] 54.8%`
 
 ## Provinces Overview
 
 <details>
-<summary><b>Barcelona (180/311 - 57.9%)</b></summary>
+<summary><b>Barcelona (182/311 - 58.5%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -108,13 +108,13 @@ Progress: **54.5%**
 | Fonollosa | `fonollosa` | ❌ Pending |
 | Font-rubí | `font-rubi` | ❌ Pending |
 | Gaià | `gaia` | ❌ Pending |
-| Gallifa | `gallifa` | ❌ Pending |
+| Gallifa | `gallifa` | ✅ Downloaded |
 | Gavà | `gava` | ✅ Downloaded |
 | Gelida | `gelida` | ✅ Downloaded |
 | Gironella | `gironella` | ✅ Downloaded |
 | Gisclareny | `gisclareny` | ✅ Downloaded |
 | Granera | `granera` | ✅ Downloaded |
-| Granollers | `granollers` | ❌ Pending |
+| Granollers | `granollers` | ✅ Downloaded |
 | Gualba | `gualba` | ✅ Downloaded |
 | Guardiola de Berguedà | `guardiola-de-bergueda` | ✅ Downloaded |
 | Gurb | `gurb` | ✅ Downloaded |
@@ -558,7 +558,7 @@ Progress: **54.5%**
 </details>
 
 <details>
-<summary><b>Lleida (129/231 - 55.8%)</b></summary>
+<summary><b>Lleida (130/231 - 56.3%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -653,9 +653,9 @@ Progress: **54.5%**
 | Gimenells i el Pla de la Font | `gimenells-i-el-pla-de-la-font` | ✅ Downloaded |
 | Golmés | `golmes` | ✅ Downloaded |
 | Gósol | `gosol` | ✅ Downloaded |
-| Granyanella | `granyanella` | ❌ Pending |
+| Granyanella | `granyanella` | ✅ Downloaded |
 | Granyena de les Garrigues | `granyena-de-les-garrigues` | ❌ Pending |
-| Granyena de Segarra | `granyena-de-segarra` | ❌ Pending |
+| Granyena de Segarra | `granyena-de-segarra` | 🔍 Has Candidate |
 | Guimerà | `guimera` | ✅ Downloaded |
 | Guissona | `guissona` | ✅ Downloaded |
 | Guixers | `guixers` | ✅ Downloaded |

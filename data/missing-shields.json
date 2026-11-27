@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "data/municipalities.json",
   "municipalityCount": 947,
-  "downloadedCount": 516,
-  "missingCount": 431,
+  "downloadedCount": 519,
+  "missingCount": 428,
   "candidateFilesAreAdvisory": true,
   "missingBySlug": {
     "abrera": {
@@ -596,16 +596,6 @@
       "rawSvgPresent": false,
       "nextStep": "find-reviewed-commons-svg"
     },
-    "gallifa": {
-      "slug": "gallifa",
-      "name": "Gallifa",
-      "province": "Barcelona",
-      "rawSvgPath": "raw/svg/gallifa.svg",
-      "assetSvgPath": "assets/svg/gallifa.svg",
-      "candidatePath": "data/commons-candidates/gallifa.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
     "garrigoles": {
       "slug": "garrigoles",
       "name": "Garrigoles",
@@ -613,26 +603,6 @@
       "rawSvgPath": "raw/svg/garrigoles.svg",
       "assetSvgPath": "assets/svg/garrigoles.svg",
       "candidatePath": "data/commons-candidates/garrigoles.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "granollers": {
-      "slug": "granollers",
-      "name": "Granollers",
-      "province": "Barcelona",
-      "rawSvgPath": "raw/svg/granollers.svg",
-      "assetSvgPath": "assets/svg/granollers.svg",
-      "candidatePath": "data/commons-candidates/granollers.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "granyanella": {
-      "slug": "granyanella",
-      "name": "Granyanella",
-      "province": "Lleida",
-      "rawSvgPath": "raw/svg/granyanella.svg",
-      "assetSvgPath": "assets/svg/granyanella.svg",
-      "candidatePath": "data/commons-candidates/granyanella.json",
       "rawSvgPresent": false,
       "nextStep": "find-reviewed-commons-svg"
     },
