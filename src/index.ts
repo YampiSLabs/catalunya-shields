@@ -269,6 +269,9 @@ export { default as IsonaIConcaDellà } from "../assets/svg/isona-i-conca-della.
 export { default as Isòvol } from "../assets/svg/isovol.svg";
 export { default as IvarsDeNoguera } from "../assets/svg/ivars-de-noguera.svg";
 export { default as IvarsDUrgell } from "../assets/svg/ivars-durgell.svg";
+export { default as Juià } from "../assets/svg/juia.svg";
+export { default as Juncosa } from "../assets/svg/juncosa.svg";
+export { default as Juneda } from "../assets/svg/juneda.svg";
 export { default as LaBisbalDelPenedès } from "../assets/svg/la-bisbal-del-penedes.svg";
 export { default as LaBisbalDEmpordà } from "../assets/svg/la-bisbal-demporda.svg";
 export { default as LaGarriga } from "../assets/svg/la-garriga.svg";
@@ -296,6 +299,7 @@ export { default as LaTorreDeFontaubella } from "../assets/svg/la-torre-de-fonta
 export { default as LaVajol } from "../assets/svg/la-vajol.svg";
 export { default as LaVallDeBianya } from "../assets/svg/la-vall-de-bianya.svg";
 export { default as LaVallDEnBas } from "../assets/svg/la-vall-den-bas.svg";
+export { default as Les } from "../assets/svg/les.svg";
 export { default as LesCabanyes } from "../assets/svg/les-cabanyes.svg";
 export { default as LEscala } from "../assets/svg/lescala.svg";
 export { default as LesFranquesesDelVallès } from "../assets/svg/les-franqueses-del-valles.svg";
@@ -303,6 +307,7 @@ export { default as LesLlosses } from "../assets/svg/les-llosses.svg";
 export { default as LesMasiesDeRoda } from "../assets/svg/les-masies-de-roda.svg";
 export { default as LesMasiesDeVoltregà } from "../assets/svg/les-masies-de-voltrega.svg";
 export { default as LHospitaletDeLlobregat } from "../assets/svg/lhospitalet-de-llobregat.svg";
+export { default as Linyola } from "../assets/svg/linyola.svg";
 export { default as Llambilles } from "../assets/svg/llambilles.svg";
 export { default as Llanars } from "../assets/svg/llanars.svg";
 export { default as Llançà } from "../assets/svg/llanca.svg";

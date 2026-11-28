@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "data/municipalities.json",
   "municipalityCount": 947,
-  "downloadedCount": 519,
-  "missingCount": 428,
+  "downloadedCount": 524,
+  "missingCount": 423,
   "candidateFilesAreAdvisory": true,
   "missingBySlug": {
     "abrera": {
@@ -663,56 +663,6 @@
       "rawSvgPath": "raw/svg/josa-i-tuixen.svg",
       "assetSvgPath": "assets/svg/josa-i-tuixen.svg",
       "candidatePath": "data/commons-candidates/josa-i-tuixen.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "juia": {
-      "slug": "juia",
-      "name": "Juià",
-      "province": "Girona",
-      "rawSvgPath": "raw/svg/juia.svg",
-      "assetSvgPath": "assets/svg/juia.svg",
-      "candidatePath": "data/commons-candidates/juia.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "juncosa": {
-      "slug": "juncosa",
-      "name": "Juncosa",
-      "province": "Lleida",
-      "rawSvgPath": "raw/svg/juncosa.svg",
-      "assetSvgPath": "assets/svg/juncosa.svg",
-      "candidatePath": "data/commons-candidates/juncosa.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "juneda": {
-      "slug": "juneda",
-      "name": "Juneda",
-      "province": "Lleida",
-      "rawSvgPath": "raw/svg/juneda.svg",
-      "assetSvgPath": "assets/svg/juneda.svg",
-      "candidatePath": "data/commons-candidates/juneda.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "les": {
-      "slug": "les",
-      "name": "Les",
-      "province": "Lleida",
-      "rawSvgPath": "raw/svg/les.svg",
-      "assetSvgPath": "assets/svg/les.svg",
-      "candidatePath": "data/commons-candidates/les.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "linyola": {
-      "slug": "linyola",
-      "name": "Linyola",
-      "province": "Lleida",
-      "rawSvgPath": "raw/svg/linyola.svg",
-      "assetSvgPath": "assets/svg/linyola.svg",
-      "candidatePath": "data/commons-candidates/linyola.json",
       "rawSvgPresent": false,
       "nextStep": "find-reviewed-commons-svg"
     },

@@ -1,11 +1,11 @@
 # Catalunya Shields Status 🛡️
 
 Total municipalities: **947**
-Downloaded: **519**
-Pending: **428**
-Progress: **54.8%**
+Downloaded: **524**
+Pending: **423**
+Progress: **55.3%**
 
-`[████████████████░░░░░░░░░░░░░░] 54.8%`
+`[█████████████████░░░░░░░░░░░░░] 55.3%`
 
 ## Provinces Overview
 
@@ -329,7 +329,7 @@ Progress: **54.8%**
 </details>
 
 <details>
-<summary><b>Girona (113/221 - 51.1%)</b></summary>
+<summary><b>Girona (114/221 - 51.6%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -410,7 +410,7 @@ Progress: **54.8%**
 | Hostalric | `hostalric` | ✅ Downloaded |
 | Isòvol | `isovol` | ✅ Downloaded |
 | Jafre | `jafre` | ❌ Pending |
-| Juià | `juia` | ❌ Pending |
+| Juià | `juia` | ✅ Downloaded |
 | l'Armentera | `larmentera` | ✅ Downloaded |
 | l'Escala | `lescala` | ✅ Downloaded |
 | la Bisbal d'Empordà | `la-bisbal-demporda` | ✅ Downloaded |
@@ -558,7 +558,7 @@ Progress: **54.8%**
 </details>
 
 <details>
-<summary><b>Lleida (130/231 - 56.3%)</b></summary>
+<summary><b>Lleida (134/231 - 58.0%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -664,8 +664,8 @@ Progress: **54.8%**
 | Ivars de Noguera | `ivars-de-noguera` | ✅ Downloaded |
 | Ivorra | `ivorra` | ❌ Pending |
 | Josa i Tuixén | `josa-i-tuixen` | ❌ Pending |
-| Juncosa | `juncosa` | ❌ Pending |
-| Juneda | `juneda` | ❌ Pending |
+| Juncosa | `juncosa` | ✅ Downloaded |
+| Juneda | `juneda` | ✅ Downloaded |
 | l'Albagés | `lalbages` | ❌ Pending |
 | l'Albi | `lalbi` | ❌ Pending |
 | l'Espluga Calba | `lespluga-calba` | ❌ Pending |
@@ -685,13 +685,13 @@ Progress: **54.8%**
 | la Torre de Cabdella | `la-torre-de-cabdella` | ✅ Downloaded |
 | la Vall de Boí | `la-vall-de-boi` | ❌ Pending |
 | la Vansa i Fórnols | `la-vansa-i-fornols` | ❌ Pending |
-| Les | `les` | ❌ Pending |
+| Les | `les` | ✅ Downloaded |
 | les Avellanes i Santa Linya | `les-avellanes-i-santa-linya` | ❌ Pending |
 | les Borges Blanques | `les-borges-blanques` | ❌ Pending |
 | les Oluges | `les-oluges` | ❌ Pending |
 | les Valls d'Aguilar | `les-valls-daguilar` | ❌ Pending |
 | les Valls de Valira | `les-valls-de-valira` | ❌ Pending |
-| Linyola | `linyola` | ❌ Pending |
+| Linyola | `linyola` | ✅ Downloaded |
 | Lladorre | `lladorre` | ❌ Pending |
 | Lladurs | `lladurs` | ❌ Pending |
 | Llardecans | `llardecans` | ✅ Downloaded |
