@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "data/municipalities.json",
   "municipalityCount": 947,
-  "downloadedCount": 524,
-  "missingCount": 423,
+  "downloadedCount": 528,
+  "missingCount": 419,
   "candidateFilesAreAdvisory": true,
   "missingBySlug": {
     "abrera": {
@@ -396,26 +396,6 @@
       "rawSvgPresent": false,
       "nextStep": "find-reviewed-commons-svg"
     },
-    "flix": {
-      "slug": "flix",
-      "name": "Flix",
-      "province": "Tarragona",
-      "rawSvgPath": "raw/svg/flix.svg",
-      "assetSvgPath": "assets/svg/flix.svg",
-      "candidatePath": "data/commons-candidates/flix.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "fogars-de-montclus": {
-      "slug": "fogars-de-montclus",
-      "name": "Fogars de Montclús",
-      "province": "Barcelona",
-      "rawSvgPath": "raw/svg/fogars-de-montclus.svg",
-      "assetSvgPath": "assets/svg/fogars-de-montclus.svg",
-      "candidatePath": "data/commons-candidates/fogars-de-montclus.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
     "fogars-de-la-selva": {
       "slug": "fogars-de-la-selva",
       "name": "Fogars de la Selva",
@@ -423,26 +403,6 @@
       "rawSvgPath": "raw/svg/fogars-de-la-selva.svg",
       "assetSvgPath": "assets/svg/fogars-de-la-selva.svg",
       "candidatePath": "data/commons-candidates/fogars-de-la-selva.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "foixa": {
-      "slug": "foixa",
-      "name": "Foixà",
-      "province": "Girona",
-      "rawSvgPath": "raw/svg/foixa.svg",
-      "assetSvgPath": "assets/svg/foixa.svg",
-      "candidatePath": "data/commons-candidates/foixa.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "folgueroles": {
-      "slug": "folgueroles",
-      "name": "Folgueroles",
-      "province": "Barcelona",
-      "rawSvgPath": "raw/svg/folgueroles.svg",
-      "assetSvgPath": "assets/svg/folgueroles.svg",
-      "candidatePath": "data/commons-candidates/folgueroles.json",
       "rawSvgPresent": false,
       "nextStep": "find-reviewed-commons-svg"
     },

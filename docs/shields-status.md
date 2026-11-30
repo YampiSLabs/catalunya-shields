@@ -1,16 +1,16 @@
 # Catalunya Shields Status 🛡️
 
 Total municipalities: **947**
-Downloaded: **524**
-Pending: **423**
-Progress: **55.3%**
+Downloaded: **528**
+Pending: **419**
+Progress: **55.8%**
 
-`[█████████████████░░░░░░░░░░░░░] 55.3%`
+`[█████████████████░░░░░░░░░░░░░] 55.8%`
 
 ## Provinces Overview
 
 <details>
-<summary><b>Barcelona (182/311 - 58.5%)</b></summary>
+<summary><b>Barcelona (184/311 - 59.2%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -103,8 +103,8 @@ Progress: **55.3%**
 | Esplugues de Llobregat | `esplugues-de-llobregat` | ✅ Downloaded |
 | Fígols | `figols` | ❌ Pending |
 | Fogars de la Selva | `fogars-de-la-selva` | ❌ Pending |
-| Fogars de Montclús | `fogars-de-montclus` | ❌ Pending |
-| Folgueroles | `folgueroles` | ❌ Pending |
+| Fogars de Montclús | `fogars-de-montclus` | ✅ Downloaded |
+| Folgueroles | `folgueroles` | ✅ Downloaded |
 | Fonollosa | `fonollosa` | ❌ Pending |
 | Font-rubí | `font-rubi` | ❌ Pending |
 | Gaià | `gaia` | ❌ Pending |
@@ -329,7 +329,7 @@ Progress: **55.3%**
 </details>
 
 <details>
-<summary><b>Girona (114/221 - 51.6%)</b></summary>
+<summary><b>Girona (115/221 - 52.0%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -393,7 +393,7 @@ Progress: **55.3%**
 | Esponellà | `esponella` | ✅ Downloaded |
 | Figueres | `figueres` | ❌ Pending |
 | Flaçà | `flaca` | ❌ Pending |
-| Foixà | `foixa` | ❌ Pending |
+| Foixà | `foixa` | ✅ Downloaded |
 | Fontanals de Cerdanya | `fontanals-de-cerdanya` | ❌ Pending |
 | Fontanilles | `fontanilles` | ❌ Pending |
 | Fontcoberta | `fontcoberta` | ❌ Pending |
@@ -646,7 +646,7 @@ Progress: **55.3%**
 | Esterri de Cardós | `esterri-de-cardos` | ✅ Downloaded |
 | Farrera | `farrera` | ❌ Pending |
 | Fígols i Alinyà | `figols-i-alinya` | ❌ Pending |
-| Fondarella | `fondarella` | ❌ Pending |
+| Fondarella | `fondarella` | 🔍 Has Candidate |
 | Foradada | `foradada` | ❌ Pending |
 | Fulleda | `fulleda` | ❌ Pending |
 | Gavet de la Conca | `gavet-de-la-conca` | ✅ Downloaded |
@@ -797,7 +797,7 @@ Progress: **55.3%**
 </details>
 
 <details>
-<summary><b>Tarragona (94/184 - 51.1%)</b></summary>
+<summary><b>Tarragona (95/184 - 51.6%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -863,7 +863,7 @@ Progress: **55.3%**
 | els Pallaresos | `els-pallaresos` | ❌ Pending |
 | Falset | `falset` | ❌ Pending |
 | Figuerola del Camp | `figuerola-del-camp` | ❌ Pending |
-| Flix | `flix` | ❌ Pending |
+| Flix | `flix` | ✅ Downloaded |
 | Forès | `fores` | ❌ Pending |
 | Freginals | `freginals` | ❌ Pending |
 | Gandesa | `gandesa` | ✅ Downloaded |
