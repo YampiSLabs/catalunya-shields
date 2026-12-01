@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "data/municipalities.json",
   "municipalityCount": 947,
-  "downloadedCount": 528,
-  "missingCount": 419,
+  "downloadedCount": 530,
+  "missingCount": 417,
   "candidateFilesAreAdvisory": true,
   "missingBySlug": {
     "abrera": {
@@ -2813,26 +2813,6 @@
       "rawSvgPath": "raw/svg/ullastrell.svg",
       "assetSvgPath": "assets/svg/ullastrell.svg",
       "candidatePath": "data/commons-candidates/ullastrell.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "ullastret": {
-      "slug": "ullastret",
-      "name": "Ullastret",
-      "province": "Girona",
-      "rawSvgPath": "raw/svg/ullastret.svg",
-      "assetSvgPath": "assets/svg/ullastret.svg",
-      "candidatePath": "data/commons-candidates/ullastret.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "ulldecona": {
-      "slug": "ulldecona",
-      "name": "Ulldecona",
-      "province": "Tarragona",
-      "rawSvgPath": "raw/svg/ulldecona.svg",
-      "assetSvgPath": "assets/svg/ulldecona.svg",
-      "candidatePath": "data/commons-candidates/ulldecona.json",
       "rawSvgPresent": false,
       "nextStep": "find-reviewed-commons-svg"
     },

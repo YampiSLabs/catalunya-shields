@@ -502,6 +502,8 @@ export { default as Tortosa } from "../assets/svg/tortosa.svg";
 export { default as Toses } from "../assets/svg/toses.svg";
 export { default as TossaDeMar } from "../assets/svg/tossa-de-mar.svg";
 export { default as Tremp } from "../assets/svg/tremp.svg";
+export { default as Ullastret } from "../assets/svg/ullastret.svg";
+export { default as Ulldecona } from "../assets/svg/ulldecona.svg";
 export { default as Vallclara } from "../assets/svg/vallclara.svg";
 export { default as VallfogonaDeBalaguer } from "../assets/svg/vallfogona-de-balaguer.svg";
 export { default as VallfogonaDeRipollès } from "../assets/svg/vallfogona-de-ripolles.svg";

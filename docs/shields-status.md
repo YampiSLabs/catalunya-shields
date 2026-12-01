@@ -1,11 +1,11 @@
 # Catalunya Shields Status 🛡️
 
 Total municipalities: **947**
-Downloaded: **528**
-Pending: **419**
-Progress: **55.8%**
+Downloaded: **530**
+Pending: **417**
+Progress: **56.0%**
 
-`[█████████████████░░░░░░░░░░░░░] 55.8%`
+`[█████████████████░░░░░░░░░░░░░] 56.0%`
 
 ## Provinces Overview
 
@@ -329,7 +329,7 @@ Progress: **55.8%**
 </details>
 
 <details>
-<summary><b>Girona (115/221 - 52.0%)</b></summary>
+<summary><b>Girona (116/221 - 52.5%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -527,7 +527,7 @@ Progress: **55.8%**
 | Toses | `toses` | ✅ Downloaded |
 | Tossa de Mar | `tossa-de-mar` | ✅ Downloaded |
 | Ullà | `ulla` | ❌ Pending |
-| Ullastret | `ullastret` | ❌ Pending |
+| Ullastret | `ullastret` | ✅ Downloaded |
 | Ultramort | `ultramort` | ❌ Pending |
 | Urús | `urus` | ❌ Pending |
 | Vall-llobrega | `vall-llobrega` | ❌ Pending |
@@ -797,7 +797,7 @@ Progress: **55.8%**
 </details>
 
 <details>
-<summary><b>Tarragona (95/184 - 51.6%)</b></summary>
+<summary><b>Tarragona (96/184 - 52.2%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -964,7 +964,7 @@ Progress: **55.8%**
 | Torredembarra | `torredembarra` | ✅ Downloaded |
 | Torroja del Priorat | `torroja-del-priorat` | ❌ Pending |
 | Tortosa | `tortosa` | ✅ Downloaded |
-| Ulldecona | `ulldecona` | ❌ Pending |
+| Ulldecona | `ulldecona` | ✅ Downloaded |
 | Ulldemolins | `ulldemolins` | ❌ Pending |
 | Vallclara | `vallclara` | ✅ Downloaded |
 | Vallfogona de Riucorb | `vallfogona-de-riucorb` | ✅ Downloaded |
