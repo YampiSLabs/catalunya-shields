@@ -1,0 +1,23 @@
+[
+  {
+    "title": "File:Escut de Xerta.svg",
+    "score": 160,
+    "confidence": "high",
+    "isSvg": true,
+    "matchesMunicipality": true
+  },
+  {
+    "title": "File:Escut-xerta.jpg",
+    "score": 90,
+    "confidence": "medium",
+    "isSvg": false,
+    "matchesMunicipality": true
+  },
+  {
+    "title": "File:Antic escut de Xerta.svg",
+    "score": 30,
+    "confidence": "low",
+    "isSvg": true,
+    "matchesMunicipality": false
+  }
+]

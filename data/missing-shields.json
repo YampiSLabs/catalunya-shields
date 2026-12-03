@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "data/municipalities.json",
   "municipalityCount": 947,
-  "downloadedCount": 530,
-  "missingCount": 417,
+  "downloadedCount": 532,
+  "missingCount": 415,
   "candidateFilesAreAdvisory": true,
   "missingBySlug": {
     "abrera": {
@@ -3366,16 +3366,6 @@
       "rawSvgPresent": false,
       "nextStep": "find-reviewed-commons-svg"
     },
-    "vinyols-i-els-arcs": {
-      "slug": "vinyols-i-els-arcs",
-      "name": "Vinyols i els Arcs",
-      "province": "Tarragona",
-      "rawSvgPath": "raw/svg/vinyols-i-els-arcs.svg",
-      "assetSvgPath": "assets/svg/vinyols-i-els-arcs.svg",
-      "candidatePath": "data/commons-candidates/vinyols-i-els-arcs.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
     "viver-i-serrateix": {
       "slug": "viver-i-serrateix",
       "name": "Viver i Serrateix",
@@ -3393,16 +3383,6 @@
       "rawSvgPath": "raw/svg/vulpellac-fonteta-i-peratallada.svg",
       "assetSvgPath": "assets/svg/vulpellac-fonteta-i-peratallada.svg",
       "candidatePath": "data/commons-candidates/vulpellac-fonteta-i-peratallada.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "xerta": {
-      "slug": "xerta",
-      "name": "Xerta",
-      "province": "Tarragona",
-      "rawSvgPath": "raw/svg/xerta.svg",
-      "assetSvgPath": "assets/svg/xerta.svg",
-      "candidatePath": "data/commons-candidates/xerta.json",
       "rawSvgPresent": false,
       "nextStep": "find-reviewed-commons-svg"
     },

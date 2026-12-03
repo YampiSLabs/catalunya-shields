@@ -1,11 +1,11 @@
 # Catalunya Shields Status 🛡️
 
 Total municipalities: **947**
-Downloaded: **530**
-Pending: **417**
-Progress: **56.0%**
+Downloaded: **532**
+Pending: **415**
+Progress: **56.2%**
 
-`[█████████████████░░░░░░░░░░░░░] 56.0%`
+`[█████████████████░░░░░░░░░░░░░] 56.2%`
 
 ## Provinces Overview
 
@@ -797,7 +797,7 @@ Progress: **56.0%**
 </details>
 
 <details>
-<summary><b>Tarragona (96/184 - 52.2%)</b></summary>
+<summary><b>Tarragona (98/184 - 53.3%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -983,8 +983,8 @@ Progress: **56.0%**
 | Vilaverd | `vilaverd` | ❌ Pending |
 | Vimbodí i Poblet | `vimbodi-i-poblet` | ❌ Pending |
 | Vinebre | `vinebre` | ❌ Pending |
-| Vinyols i els Arcs | `vinyols-i-els-arcs` | ❌ Pending |
-| Xerta | `xerta` | ❌ Pending |
+| Vinyols i els Arcs | `vinyols-i-els-arcs` | ✅ Downloaded |
+| Xerta | `xerta` | ✅ Downloaded |
 
 </details>
 

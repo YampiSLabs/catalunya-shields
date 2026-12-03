@@ -528,3 +528,5 @@ export { default as VilanovaDelVallès } from "../assets/svg/vilanova-del-valles
 export { default as VilanovaDePrades } from "../assets/svg/vilanova-de-prades.svg";
 export { default as VilanovaDeSau } from "../assets/svg/vilanova-de-sau.svg";
 export { default as VilanovaDeSegrià } from "../assets/svg/vilanova-de-segria.svg";
+export { default as VinyolsIElsArcs } from "../assets/svg/vinyols-i-els-arcs.svg";
+export { default as Xerta } from "../assets/svg/xerta.svg";
