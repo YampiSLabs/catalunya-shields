@@ -286,6 +286,9 @@ export { default as LaGuinguetaDÀneu } from "../assets/svg/la-guingueta-daneu.s
 export { default as LAmetllaDelVallès } from "../assets/svg/lametlla-del-valles.svg";
 export { default as LAmetllaDeMar } from "../assets/svg/lametlla-de-mar.svg";
 export { default as LAmpolla } from "../assets/svg/lampolla.svg";
+export { default as LaPoblaDeCérvoles } from "../assets/svg/la-pobla-de-cervoles.svg";
+export { default as LaPoblaDeClaramunt } from "../assets/svg/la-pobla-de-claramunt.svg";
+export { default as LaPoblaDeMafumet } from "../assets/svg/la-pobla-de-mafumet.svg";
 export { default as LaPoblaDeSegur } from "../assets/svg/la-pobla-de-segur.svg";
 export { default as LaPortella } from "../assets/svg/la-portella.svg";
 export { default as LaQuar } from "../assets/svg/la-quar.svg";

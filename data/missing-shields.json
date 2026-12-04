@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "data/municipalities.json",
   "municipalityCount": 947,
-  "downloadedCount": 532,
-  "missingCount": 415,
+  "downloadedCount": 535,
+  "missingCount": 412,
   "candidateFilesAreAdvisory": true,
   "missingBySlug": {
     "abrera": {
@@ -3906,26 +3906,6 @@
       "rawSvgPresent": false,
       "nextStep": "find-reviewed-commons-svg"
     },
-    "la-pobla-de-claramunt": {
-      "slug": "la-pobla-de-claramunt",
-      "name": "la Pobla de Claramunt",
-      "province": "Barcelona",
-      "rawSvgPath": "raw/svg/la-pobla-de-claramunt.svg",
-      "assetSvgPath": "assets/svg/la-pobla-de-claramunt.svg",
-      "candidatePath": "data/commons-candidates/la-pobla-de-claramunt.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "la-pobla-de-cervoles": {
-      "slug": "la-pobla-de-cervoles",
-      "name": "la Pobla de Cérvoles",
-      "province": "Lleida",
-      "rawSvgPath": "raw/svg/la-pobla-de-cervoles.svg",
-      "assetSvgPath": "assets/svg/la-pobla-de-cervoles.svg",
-      "candidatePath": "data/commons-candidates/la-pobla-de-cervoles.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
     "la-pobla-de-lillet": {
       "slug": "la-pobla-de-lillet",
       "name": "la Pobla de Lillet",
@@ -3933,16 +3913,6 @@
       "rawSvgPath": "raw/svg/la-pobla-de-lillet.svg",
       "assetSvgPath": "assets/svg/la-pobla-de-lillet.svg",
       "candidatePath": "data/commons-candidates/la-pobla-de-lillet.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "la-pobla-de-mafumet": {
-      "slug": "la-pobla-de-mafumet",
-      "name": "la Pobla de Mafumet",
-      "province": "Tarragona",
-      "rawSvgPath": "raw/svg/la-pobla-de-mafumet.svg",
-      "assetSvgPath": "assets/svg/la-pobla-de-mafumet.svg",
-      "candidatePath": "data/commons-candidates/la-pobla-de-mafumet.json",
       "rawSvgPresent": false,
       "nextStep": "find-reviewed-commons-svg"
     },
