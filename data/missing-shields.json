@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "data/municipalities.json",
   "municipalityCount": 947,
-  "downloadedCount": 535,
-  "missingCount": 412,
+  "downloadedCount": 537,
+  "missingCount": 410,
   "candidateFilesAreAdvisory": true,
   "missingBySlug": {
     "abrera": {
@@ -1243,26 +1243,6 @@
       "rawSvgPath": "raw/svg/palau-saverdera.svg",
       "assetSvgPath": "assets/svg/palau-saverdera.svg",
       "candidatePath": "data/commons-candidates/palau-saverdera.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "palau-solita-i-plegamans": {
-      "slug": "palau-solita-i-plegamans",
-      "name": "Palau-solità i Plegamans",
-      "province": "Barcelona",
-      "rawSvgPath": "raw/svg/palau-solita-i-plegamans.svg",
-      "assetSvgPath": "assets/svg/palau-solita-i-plegamans.svg",
-      "candidatePath": "data/commons-candidates/palau-solita-i-plegamans.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "palleja": {
-      "slug": "palleja",
-      "name": "Pallejà",
-      "province": "Barcelona",
-      "rawSvgPath": "raw/svg/palleja.svg",
-      "assetSvgPath": "assets/svg/palleja.svg",
-      "candidatePath": "data/commons-candidates/palleja.json",
       "rawSvgPresent": false,
       "nextStep": "find-reviewed-commons-svg"
     },

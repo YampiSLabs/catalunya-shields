@@ -377,6 +377,8 @@ export { default as Olivella } from "../assets/svg/olivella.svg";
 export { default as Olot } from "../assets/svg/olot.svg";
 export { default as Olvan } from "../assets/svg/olvan.svg";
 export { default as Òrrius } from "../assets/svg/orrius.svg";
+export { default as PalauSolitàIPlegamans } from "../assets/svg/palau-solita-i-plegamans.svg";
+export { default as Pallejà } from "../assets/svg/palleja.svg";
 export { default as Perafita } from "../assets/svg/perafita.svg";
 export { default as Pratdip } from "../assets/svg/pratdip.svg";
 export { default as PratsDeLluçanès } from "../assets/svg/prats-de-llucanes.svg";

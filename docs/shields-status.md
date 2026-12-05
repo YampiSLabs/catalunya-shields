@@ -1,16 +1,16 @@
 # Catalunya Shields Status 🛡️
 
 Total municipalities: **947**
-Downloaded: **535**
-Pending: **412**
-Progress: **56.5%**
+Downloaded: **537**
+Pending: **410**
+Progress: **56.7%**
 
-`[█████████████████░░░░░░░░░░░░░] 56.5%`
+`[█████████████████░░░░░░░░░░░░░] 56.7%`
 
 ## Provinces Overview
 
 <details>
-<summary><b>Barcelona (185/311 - 59.5%)</b></summary>
+<summary><b>Barcelona (187/311 - 60.1%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -186,8 +186,8 @@ Progress: **56.5%**
 | Òrrius | `orrius` | ✅ Downloaded |
 | Pacs del Penedès | `pacs-del-penedes` | ❌ Pending |
 | Palafolls | `palafolls` | ❌ Pending |
-| Palau-solità i Plegamans | `palau-solita-i-plegamans` | ❌ Pending |
-| Pallejà | `palleja` | ❌ Pending |
+| Palau-solità i Plegamans | `palau-solita-i-plegamans` | ✅ Downloaded |
+| Pallejà | `palleja` | ✅ Downloaded |
 | Parets del Vallès | `parets-del-valles` | ❌ Pending |
 | Perafita | `perafita` | ✅ Downloaded |
 | Piera | `piera` | ❌ Pending |
