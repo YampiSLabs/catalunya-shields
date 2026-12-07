@@ -1,16 +1,16 @@
 # Catalunya Shields Status 🛡️
 
 Total municipalities: **947**
-Downloaded: **537**
-Pending: **410**
-Progress: **56.7%**
+Downloaded: **542**
+Pending: **405**
+Progress: **57.2%**
 
-`[█████████████████░░░░░░░░░░░░░] 56.7%`
+`[█████████████████░░░░░░░░░░░░░] 57.2%`
 
 ## Provinces Overview
 
 <details>
-<summary><b>Barcelona (187/311 - 60.1%)</b></summary>
+<summary><b>Barcelona (188/311 - 60.5%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -98,7 +98,7 @@ Progress: **56.7%**
 | el Pont de Vilomara i Rocafort | `el-pont-de-vilomara-i-rocafort` | ✅ Downloaded |
 | el Prat de Llobregat | `el-prat-de-llobregat` | ❌ Pending |
 | els Hostalets de Pierola | `els-hostalets-de-pierola` | ❌ Pending |
-| els Prats de Rei | `els-prats-de-rei` | ❌ Pending |
+| els Prats de Rei | `els-prats-de-rei` | ✅ Downloaded |
 | Esparreguera | `esparreguera` | ✅ Downloaded |
 | Esplugues de Llobregat | `esplugues-de-llobregat` | ✅ Downloaded |
 | Fígols | `figols` | ❌ Pending |
@@ -558,7 +558,7 @@ Progress: **56.7%**
 </details>
 
 <details>
-<summary><b>Lleida (135/231 - 58.4%)</b></summary>
+<summary><b>Lleida (138/231 - 59.7%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -635,9 +635,9 @@ Progress: **56.7%**
 | el Vilosell | `el-vilosell` | ✅ Downloaded |
 | els Alamús | `els-alamus` | ❌ Pending |
 | els Omellons | `els-omellons` | ❌ Pending |
-| els Omells de na Gaia | `els-omells-de-na-gaia` | ❌ Pending |
-| els Plans de Sió | `els-plans-de-sio` | ❌ Pending |
-| els Torms | `els-torms` | ❌ Pending |
+| els Omells de na Gaia | `els-omells-de-na-gaia` | ✅ Downloaded |
+| els Plans de Sió | `els-plans-de-sio` | ✅ Downloaded |
+| els Torms | `els-torms` | ✅ Downloaded |
 | Es Bòrdes | `es-bordes` | ✅ Downloaded |
 | Espot | `espot` | ✅ Downloaded |
 | Estamariu | `estamariu` | ✅ Downloaded |
@@ -797,7 +797,7 @@ Progress: **56.7%**
 </details>
 
 <details>
-<summary><b>Tarragona (99/184 - 53.8%)</b></summary>
+<summary><b>Tarragona (100/184 - 54.3%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -860,7 +860,7 @@ Progress: **56.7%**
 | el Vendrell | `el-vendrell` | ✅ Downloaded |
 | els Garidells | `els-garidells` | ❌ Pending |
 | els Guiamets | `els-guiamets` | ❌ Pending |
-| els Pallaresos | `els-pallaresos` | ❌ Pending |
+| els Pallaresos | `els-pallaresos` | ✅ Downloaded |
 | Falset | `falset` | ❌ Pending |
 | Figuerola del Camp | `figuerola-del-camp` | ❌ Pending |
 | Flix | `flix` | ✅ Downloaded |

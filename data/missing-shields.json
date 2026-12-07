@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "data/municipalities.json",
   "municipalityCount": 947,
-  "downloadedCount": 537,
-  "missingCount": 410,
+  "downloadedCount": 542,
+  "missingCount": 405,
   "candidateFilesAreAdvisory": true,
   "missingBySlug": {
     "abrera": {
@@ -3503,56 +3503,6 @@
       "rawSvgPath": "raw/svg/els-omellons.svg",
       "assetSvgPath": "assets/svg/els-omellons.svg",
       "candidatePath": "data/commons-candidates/els-omellons.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "els-omells-de-na-gaia": {
-      "slug": "els-omells-de-na-gaia",
-      "name": "els Omells de na Gaia",
-      "province": "Lleida",
-      "rawSvgPath": "raw/svg/els-omells-de-na-gaia.svg",
-      "assetSvgPath": "assets/svg/els-omells-de-na-gaia.svg",
-      "candidatePath": "data/commons-candidates/els-omells-de-na-gaia.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "els-pallaresos": {
-      "slug": "els-pallaresos",
-      "name": "els Pallaresos",
-      "province": "Tarragona",
-      "rawSvgPath": "raw/svg/els-pallaresos.svg",
-      "assetSvgPath": "assets/svg/els-pallaresos.svg",
-      "candidatePath": "data/commons-candidates/els-pallaresos.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "els-plans-de-sio": {
-      "slug": "els-plans-de-sio",
-      "name": "els Plans de Sió",
-      "province": "Lleida",
-      "rawSvgPath": "raw/svg/els-plans-de-sio.svg",
-      "assetSvgPath": "assets/svg/els-plans-de-sio.svg",
-      "candidatePath": "data/commons-candidates/els-plans-de-sio.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "els-prats-de-rei": {
-      "slug": "els-prats-de-rei",
-      "name": "els Prats de Rei",
-      "province": "Barcelona",
-      "rawSvgPath": "raw/svg/els-prats-de-rei.svg",
-      "assetSvgPath": "assets/svg/els-prats-de-rei.svg",
-      "candidatePath": "data/commons-candidates/els-prats-de-rei.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "els-torms": {
-      "slug": "els-torms",
-      "name": "els Torms",
-      "province": "Lleida",
-      "rawSvgPath": "raw/svg/els-torms.svg",
-      "assetSvgPath": "assets/svg/els-torms.svg",
-      "candidatePath": "data/commons-candidates/els-torms.json",
       "rawSvgPresent": false,
       "nextStep": "find-reviewed-commons-svg"
     },
