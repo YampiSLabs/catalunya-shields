@@ -1,0 +1,23 @@
+[
+  {
+    "title": "File:Escudo de Renau (Tarragona).svg",
+    "score": 160,
+    "confidence": "high",
+    "isSvg": true,
+    "matchesMunicipality": true
+  },
+  {
+    "title": "File:Escut de Renau.png",
+    "score": 90,
+    "confidence": "medium",
+    "isSvg": false,
+    "matchesMunicipality": true
+  },
+  {
+    "title": "File:237 Placa i escut a la Casa de la Vila (Renau).jpg",
+    "score": 0,
+    "confidence": "low",
+    "isSvg": false,
+    "matchesMunicipality": false
+  }
+]

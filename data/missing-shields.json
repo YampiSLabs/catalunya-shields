@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "data/municipalities.json",
   "municipalityCount": 947,
-  "downloadedCount": 542,
-  "missingCount": 405,
+  "downloadedCount": 544,
+  "missingCount": 403,
   "candidateFilesAreAdvisory": true,
   "missingBySlug": {
     "abrera": {
@@ -1656,16 +1656,6 @@
       "rawSvgPresent": false,
       "nextStep": "find-reviewed-commons-svg"
     },
-    "renau": {
-      "slug": "renau",
-      "name": "Renau",
-      "province": "Tarragona",
-      "rawSvgPath": "raw/svg/renau.svg",
-      "assetSvgPath": "assets/svg/renau.svg",
-      "candidatePath": "data/commons-candidates/renau.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
     "rialb": {
       "slug": "rialb",
       "name": "Rialb",
@@ -1673,16 +1663,6 @@
       "rawSvgPath": "raw/svg/rialb.svg",
       "assetSvgPath": "assets/svg/rialb.svg",
       "candidatePath": "data/commons-candidates/rialb.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "riba-roja-debre": {
-      "slug": "riba-roja-debre",
-      "name": "Riba-roja d'Ebre",
-      "province": "Tarragona",
-      "rawSvgPath": "raw/svg/riba-roja-debre.svg",
-      "assetSvgPath": "assets/svg/riba-roja-debre.svg",
-      "candidatePath": "data/commons-candidates/riba-roja-debre.json",
       "rawSvgPresent": false,
       "nextStep": "find-reviewed-commons-svg"
     },

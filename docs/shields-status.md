@@ -1,11 +1,11 @@
 # Catalunya Shields Status 🛡️
 
 Total municipalities: **947**
-Downloaded: **542**
-Pending: **405**
-Progress: **57.2%**
+Downloaded: **544**
+Pending: **403**
+Progress: **57.4%**
 
-`[█████████████████░░░░░░░░░░░░░] 57.2%`
+`[█████████████████░░░░░░░░░░░░░] 57.4%`
 
 ## Provinces Overview
 
@@ -797,7 +797,7 @@ Progress: **57.2%**
 </details>
 
 <details>
-<summary><b>Tarragona (100/184 - 54.3%)</b></summary>
+<summary><b>Tarragona (102/184 - 55.4%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -937,9 +937,9 @@ Progress: **57.2%**
 | Puigpelat | `puigpelat` | ✅ Downloaded |
 | Querol | `querol` | ❌ Pending |
 | Rasquera | `rasquera` | ❌ Pending |
-| Renau | `renau` | ❌ Pending |
+| Renau | `renau` | ✅ Downloaded |
 | Reus | `reus` | ✅ Downloaded |
-| Riba-roja d'Ebre | `riba-roja-debre` | ❌ Pending |
+| Riba-roja d'Ebre | `riba-roja-debre` | ✅ Downloaded |
 | Riudecanyes | `riudecanyes` | ✅ Downloaded |
 | Riudecols | `riudecols` | ✅ Downloaded |
 | Riudoms | `riudoms` | ✅ Downloaded |
