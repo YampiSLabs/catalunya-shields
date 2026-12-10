@@ -1,16 +1,16 @@
 # Catalunya Shields Status 🛡️
 
 Total municipalities: **947**
-Downloaded: **544**
-Pending: **403**
-Progress: **57.4%**
+Downloaded: **549**
+Pending: **398**
+Progress: **58.0%**
 
-`[█████████████████░░░░░░░░░░░░░] 57.4%`
+`[█████████████████░░░░░░░░░░░░░] 58.0%`
 
 ## Provinces Overview
 
 <details>
-<summary><b>Barcelona (188/311 - 60.5%)</b></summary>
+<summary><b>Barcelona (191/311 - 61.4%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -180,9 +180,9 @@ Progress: **57.4%**
 | Olivella | `olivella` | ✅ Downloaded |
 | Olost | `olost` | 🔍 Has Candidate |
 | Olvan | `olvan` | ✅ Downloaded |
-| Orís | `oris` | ❌ Pending |
-| Oristà | `orista` | ❌ Pending |
-| Orpí | `orpi` | ❌ Pending |
+| Orís | `oris` | ✅ Downloaded |
+| Oristà | `orista` | ✅ Downloaded |
+| Orpí | `orpi` | ✅ Downloaded |
 | Òrrius | `orrius` | ✅ Downloaded |
 | Pacs del Penedès | `pacs-del-penedes` | ❌ Pending |
 | Palafolls | `palafolls` | ❌ Pending |
@@ -558,7 +558,7 @@ Progress: **57.4%**
 </details>
 
 <details>
-<summary><b>Lleida (138/231 - 59.7%)</b></summary>
+<summary><b>Lleida (140/231 - 60.6%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -720,8 +720,8 @@ Progress: **57.4%**
 | Oliana | `oliana` | ❌ Pending |
 | Oliola | `oliola` | ✅ Downloaded |
 | Olius | `olius` | ✅ Downloaded |
-| Organyà | `organya` | ❌ Pending |
-| Os de Balaguer | `os-de-balaguer` | ❌ Pending |
+| Organyà | `organya` | ✅ Downloaded |
+| Os de Balaguer | `os-de-balaguer` | ✅ Downloaded |
 | Ossó de Sió | `osso-de-sio` | ❌ Pending |
 | Penelles | `penelles` | ❌ Pending |
 | Peramola | `peramola` | ❌ Pending |

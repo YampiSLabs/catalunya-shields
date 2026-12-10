@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "data/municipalities.json",
   "municipalityCount": 947,
-  "downloadedCount": 544,
-  "missingCount": 403,
+  "downloadedCount": 549,
+  "missingCount": 398,
   "candidateFilesAreAdvisory": true,
   "missingBySlug": {
     "abrera": {
@@ -1103,56 +1103,6 @@
       "rawSvgPath": "raw/svg/ordis.svg",
       "assetSvgPath": "assets/svg/ordis.svg",
       "candidatePath": "data/commons-candidates/ordis.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "organya": {
-      "slug": "organya",
-      "name": "Organyà",
-      "province": "Lleida",
-      "rawSvgPath": "raw/svg/organya.svg",
-      "assetSvgPath": "assets/svg/organya.svg",
-      "candidatePath": "data/commons-candidates/organya.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "orista": {
-      "slug": "orista",
-      "name": "Oristà",
-      "province": "Barcelona",
-      "rawSvgPath": "raw/svg/orista.svg",
-      "assetSvgPath": "assets/svg/orista.svg",
-      "candidatePath": "data/commons-candidates/orista.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "orpi": {
-      "slug": "orpi",
-      "name": "Orpí",
-      "province": "Barcelona",
-      "rawSvgPath": "raw/svg/orpi.svg",
-      "assetSvgPath": "assets/svg/orpi.svg",
-      "candidatePath": "data/commons-candidates/orpi.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "oris": {
-      "slug": "oris",
-      "name": "Orís",
-      "province": "Barcelona",
-      "rawSvgPath": "raw/svg/oris.svg",
-      "assetSvgPath": "assets/svg/oris.svg",
-      "candidatePath": "data/commons-candidates/oris.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "os-de-balaguer": {
-      "slug": "os-de-balaguer",
-      "name": "Os de Balaguer",
-      "province": "Lleida",
-      "rawSvgPath": "raw/svg/os-de-balaguer.svg",
-      "assetSvgPath": "assets/svg/os-de-balaguer.svg",
-      "candidatePath": "data/commons-candidates/os-de-balaguer.json",
       "rawSvgPresent": false,
       "nextStep": "find-reviewed-commons-svg"
     },
