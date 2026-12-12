@@ -1,16 +1,16 @@
 # Catalunya Shields Status 🛡️
 
 Total municipalities: **947**
-Downloaded: **549**
-Pending: **398**
-Progress: **58.0%**
+Downloaded: **552**
+Pending: **395**
+Progress: **58.3%**
 
-`[█████████████████░░░░░░░░░░░░░] 58.0%`
+`[█████████████████░░░░░░░░░░░░░] 58.3%`
 
 ## Provinces Overview
 
 <details>
-<summary><b>Barcelona (191/311 - 61.4%)</b></summary>
+<summary><b>Barcelona (192/311 - 61.7%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -130,7 +130,7 @@ Progress: **58.0%**
 | la Llacuna | `la-llacuna` | ❌ Pending |
 | la Llagosta | `la-llagosta` | ❌ Pending |
 | la Nou de Berguedà | `la-nou-de-bergueda` | ❌ Pending |
-| la Palma de Cervelló | `la-palma-de-cervello` | ❌ Pending |
+| la Palma de Cervelló | `la-palma-de-cervello` | ✅ Downloaded |
 | la Pobla de Claramunt | `la-pobla-de-claramunt` | ✅ Downloaded |
 | la Pobla de Lillet | `la-pobla-de-lillet` | ❌ Pending |
 | la Quar | `la-quar` | ✅ Downloaded |
@@ -329,7 +329,7 @@ Progress: **58.0%**
 </details>
 
 <details>
-<summary><b>Girona (116/221 - 52.5%)</b></summary>
+<summary><b>Girona (117/221 - 52.9%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -416,7 +416,7 @@ Progress: **58.0%**
 | la Bisbal d'Empordà | `la-bisbal-demporda` | ✅ Downloaded |
 | la Cellera de Ter | `la-cellera-de-ter` | ❌ Pending |
 | la Jonquera | `la-jonquera` | ❌ Pending |
-| la Pera | `la-pera` | ❌ Pending |
+| la Pera | `la-pera` | ✅ Downloaded |
 | la Selva de Mar | `la-selva-de-mar` | ✅ Downloaded |
 | la Tallada d'Empordà | `la-tallada-demporda` | ❌ Pending |
 | la Vajol | `la-vajol` | ✅ Downloaded |
@@ -797,7 +797,7 @@ Progress: **58.0%**
 </details>
 
 <details>
-<summary><b>Tarragona (102/184 - 55.4%)</b></summary>
+<summary><b>Tarragona (103/184 - 56.0%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -892,7 +892,7 @@ Progress: **58.0%**
 | la Nou de Gaià | `la-nou-de-gaia` | ❌ Pending |
 | la Palma d'Ebre | `la-palma-debre` | ❌ Pending |
 | la Pobla de Mafumet | `la-pobla-de-mafumet` | ✅ Downloaded |
-| la Pobla de Massaluca | `la-pobla-de-massaluca` | 🔍 Has Candidate |
+| la Pobla de Massaluca | `la-pobla-de-massaluca` | ✅ Downloaded |
 | la Pobla de Montornès | `la-pobla-de-montornes` | ❌ Pending |
 | la Ràpita | `la-rapita` | ❌ Pending |
 | la Riba | `la-riba` | ✅ Downloaded |
