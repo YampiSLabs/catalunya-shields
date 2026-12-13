@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "data/municipalities.json",
   "municipalityCount": 947,
-  "downloadedCount": 552,
-  "missingCount": 395,
+  "downloadedCount": 557,
+  "missingCount": 390,
   "candidateFilesAreAdvisory": true,
   "missingBySlug": {
     "abrera": {
@@ -3603,56 +3603,6 @@
       "rawSvgPath": "raw/svg/la-fatarella.svg",
       "assetSvgPath": "assets/svg/la-fatarella.svg",
       "candidatePath": "data/commons-candidates/la-fatarella.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "la-febro": {
-      "slug": "la-febro",
-      "name": "la Febró",
-      "province": "Tarragona",
-      "rawSvgPath": "raw/svg/la-febro.svg",
-      "assetSvgPath": "assets/svg/la-febro.svg",
-      "candidatePath": "data/commons-candidates/la-febro.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "la-figuera": {
-      "slug": "la-figuera",
-      "name": "la Figuera",
-      "province": "Tarragona",
-      "rawSvgPath": "raw/svg/la-figuera.svg",
-      "assetSvgPath": "assets/svg/la-figuera.svg",
-      "candidatePath": "data/commons-candidates/la-figuera.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "la-floresta": {
-      "slug": "la-floresta",
-      "name": "la Floresta",
-      "province": "Lleida",
-      "rawSvgPath": "raw/svg/la-floresta.svg",
-      "assetSvgPath": "assets/svg/la-floresta.svg",
-      "candidatePath": "data/commons-candidates/la-floresta.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "la-fuliola": {
-      "slug": "la-fuliola",
-      "name": "la Fuliola",
-      "province": "Lleida",
-      "rawSvgPath": "raw/svg/la-fuliola.svg",
-      "assetSvgPath": "assets/svg/la-fuliola.svg",
-      "candidatePath": "data/commons-candidates/la-fuliola.json",
-      "rawSvgPresent": false,
-      "nextStep": "find-reviewed-commons-svg"
-    },
-    "la-galera": {
-      "slug": "la-galera",
-      "name": "la Galera",
-      "province": "Tarragona",
-      "rawSvgPath": "raw/svg/la-galera.svg",
-      "assetSvgPath": "assets/svg/la-galera.svg",
-      "candidatePath": "data/commons-candidates/la-galera.json",
       "rawSvgPresent": false,
       "nextStep": "find-reviewed-commons-svg"
     },

@@ -1,0 +1,16 @@
+[
+  {
+    "title": "File:Escut de la Galera.svg",
+    "score": 160,
+    "confidence": "high",
+    "isSvg": true,
+    "matchesMunicipality": true
+  },
+  {
+    "title": "File:126 Museu Marítim de Barcelona, rèplica de la Galera Reial, relleus i escut de la proa.jpg",
+    "score": 0,
+    "confidence": "low",
+    "isSvg": false,
+    "matchesMunicipality": false
+  }
+]

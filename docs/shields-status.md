@@ -1,11 +1,11 @@
 # Catalunya Shields Status 🛡️
 
 Total municipalities: **947**
-Downloaded: **552**
-Pending: **395**
-Progress: **58.3%**
+Downloaded: **557**
+Pending: **390**
+Progress: **58.8%**
 
-`[█████████████████░░░░░░░░░░░░░] 58.3%`
+`[██████████████████░░░░░░░░░░░░] 58.8%`
 
 ## Provinces Overview
 
@@ -558,7 +558,7 @@ Progress: **58.3%**
 </details>
 
 <details>
-<summary><b>Lleida (140/231 - 60.6%)</b></summary>
+<summary><b>Lleida (142/231 - 61.5%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -671,8 +671,8 @@ Progress: **58.3%**
 | l'Espluga Calba | `lespluga-calba` | ❌ Pending |
 | la Baronia de Rialb | `la-baronia-de-rialb` | ❌ Pending |
 | la Coma i la Pedra | `la-coma-i-la-pedra` | ❌ Pending |
-| la Floresta | `la-floresta` | ❌ Pending |
-| la Fuliola | `la-fuliola` | ❌ Pending |
+| la Floresta | `la-floresta` | ✅ Downloaded |
+| la Fuliola | `la-fuliola` | ✅ Downloaded |
 | la Granadella | `la-granadella` | ✅ Downloaded |
 | la Granja d'Escarp | `la-granja-descarp` | ✅ Downloaded |
 | la Guingueta d'Àneu | `la-guingueta-daneu` | ✅ Downloaded |
@@ -797,7 +797,7 @@ Progress: **58.3%**
 </details>
 
 <details>
-<summary><b>Tarragona (103/184 - 56.0%)</b></summary>
+<summary><b>Tarragona (106/184 - 57.6%)</b></summary>
 
 | Municipality | Slug | Status |
 | :--- | :--- | :--- |
@@ -884,9 +884,9 @@ Progress: **58.3%**
 | la Bisbal del Penedès | `la-bisbal-del-penedes` | ✅ Downloaded |
 | la Canonja | `la-canonja` | ❌ Pending |
 | la Fatarella | `la-fatarella` | ❌ Pending |
-| la Febró | `la-febro` | ❌ Pending |
-| la Figuera | `la-figuera` | ❌ Pending |
-| la Galera | `la-galera` | ❌ Pending |
+| la Febró | `la-febro` | ✅ Downloaded |
+| la Figuera | `la-figuera` | ✅ Downloaded |
+| la Galera | `la-galera` | ✅ Downloaded |
 | la Masó | `la-maso` | ❌ Pending |
 | la Morera de Montsant | `la-morera-de-montsant` | ❌ Pending |
 | la Nou de Gaià | `la-nou-de-gaia` | ❌ Pending |
